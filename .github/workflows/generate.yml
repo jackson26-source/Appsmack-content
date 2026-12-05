@@ -1,0 +1,40 @@
+name: Generate clip
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "fal model id, e.g. minimax/h3-max/image-to-video"
+        required: true
+        default: "minimax/h3-max/image-to-video"
+      input_json:
+        description: "JSON input for the model (prompt, image_url, duration, ...)"
+        required: true
+      name:
+        description: "Output file name (no extension)"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: generate
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate on fal
+        env:
+          FAL_KEY: ${{ secrets.FAL_KEY }}
+          MODEL: ${{ inputs.model }}
+          INPUT_JSON: ${{ inputs.input_json }}
+          NAME: ${{ inputs.name }}
+        run: python3 scripts/fal_generate.py
+      - name: Commit result
+        run: |
+          git config user.name "appsmack-bot"
+          git config user.email "bot@appsmack.com"
+          git add clips/
+          git commit -m "clip: ${{ inputs.name }}" || echo "nothing to commit"
+          git pull --rebase
+          git push
