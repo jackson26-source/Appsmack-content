@@ -1,0 +1,23 @@
+{
+  "model": "minimax/h3-max/text-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video, amateur home footage, slightly shaky, filmed by her boyfriend. Backyard hot tub at night lit by a porch light and the tub's underwater lights, steam rising off crystal clear water. A playful, confident adult woman in her late twenties in a bikini sits on the edge of the hot tub, laughs, kicks a splash of water toward the camera, then slides into the water and gives the camera a flirty smile. Natural phone-camera look, real-life lighting, no cinematic color grading, no slow motion. No text, no logos.",
+    "prompt_expansion_mode": "disabled",
+    "aspect_ratio": "9:16",
+    "resolution": "768P",
+    "duration": 6
+  },
+  "seconds": 7,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab539ab/QipGlRWia4d6_jIcnxDVi_minimax-h3.mp4",
+      "content_type": "video/mp4",
+      "file_name": "QipGlRWia4d6_jIcnxDVi_minimax-h3.mp4",
+      "file_size": 7324794
+    },
+    "expanded_prompt": null,
+    "timings": {
+      "inference": 3.5178323539985286
+    }
+  }
+}
