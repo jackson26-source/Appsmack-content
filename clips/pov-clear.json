@@ -1,0 +1,14 @@
+{
+  "provider": "venice",
+  "model": "minimax-h3-max-text-to-video",
+  "input": {
+    "prompt": "Handheld vertical iPhone footage at golden hour. Crystal clear sparkling blue hot tub water with the jets gently bubbling and light steam rising, the camera slowly moves over the water, then a man's bare feet and legs step down into the clear water. Backyard with string lights. Natural phone camera look, real daylight, no cinematic color grading, no slow motion. No text, no logos, no on-screen graphics.",
+    "duration": "6s",
+    "resolution": "1080P",
+    "aspect_ratio": "9:16",
+    "model": "minimax-h3-max-text-to-video"
+  },
+  "quote_usd": 0.75,
+  "queue_id": "01a24a7d-48d8-7351-afe6-fa8053e892be",
+  "seconds": 21
+}
