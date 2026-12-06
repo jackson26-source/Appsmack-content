@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast",
+  "input": {
+    "prompt": "Full-frame vertical 9:16 handheld iPhone video that fills the whole frame, amateur home footage, filmed by his wife standing on the patio. Sunny late afternoon, suburban backyard. In the foreground, a backyard hot tub with crystal clear sparkling blue water and gently bubbling jets. A man in his thirties in a gray t-shirt and shorts stands DRY on the patio next to the hot tub, not in the water. Behind the hot tub is a tall wooden privacy fence between two yards; his neighbor, a man in his forties in a blue polo shirt, is on the other side of the fence, only his head, shoulders and forearms visible as he leans on top of the fence. The neighbor looks at the clear water in disbelief and asks: \"How is your hot tub always so clear? Mine looks like soup.\" The first man grins, takes his phone out of his pocket, holds it up toward the neighbor and says: \"TubWise.\" The neighbor leans in and squints at the phone. Natural phone camera look, real daylight, natural speech audio, no music, no subtitles, no text, no logos.",
+    "aspect_ratio": "9:16",
+    "duration": "8s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "letterbox, black bars, subtitles, captions, text, music, person standing in the water, wearing clothes in the hot tub, floating objects, cloudy water"
+  },
+  "seconds": 110,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab5631c/bC4lmAdJt-lj9u7WQL8g7_d5b078180f8e43f994cc075d53e009b2.mp4",
+      "content_type": "video/mp4",
+      "file_name": "d5b078180f8e43f994cc075d53e009b2.mp4",
+      "file_size": 21501926
+    }
+  }
+}
