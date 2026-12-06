@@ -1,0 +1,14 @@
+{
+  "provider": "venice",
+  "model": "minimax-h3-max-text-to-video",
+  "input": {
+    "prompt": "Close-up POV handheld vertical iPhone footage. A man's hand holds a small plastic measuring scoop of white granules over a bubbling hot tub with the jets running and slowly pours the granules into the water, they swirl and dissolve. Backyard, afternoon light. Natural phone camera look, real daylight, no cinematic color grading, no slow motion. No text, no logos, no on-screen graphics.",
+    "duration": "6s",
+    "resolution": "1080P",
+    "aspect_ratio": "9:16",
+    "model": "minimax-h3-max-text-to-video"
+  },
+  "quote_usd": 0.75,
+  "queue_id": "01a24a7c-fbee-7500-af24-93026260db03",
+  "seconds": 14
+}
