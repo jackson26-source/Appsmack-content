@@ -1,0 +1,14 @@
+{
+  "provider": "venice",
+  "model": "minimax-h3-max-text-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video, amateur home footage at night, slightly shaky, filmed by her boyfriend. Backyard pool and hot tub with glowing blue underwater lights. A confident, curvy, voluptuous adult woman in her late twenties with an hourglass figure, wearing a black bikini that stays on the whole time, sits on the edge of the hot tub with wet hair pushed back, looks straight into the camera with a flirty half smile, bites her lower lip, then curls one finger to say come here and laughs. Tasteful, no nudity. Natural phone camera look, real lighting, no cinematic color grading, no slow motion. No text, no logos.",
+    "duration": "6s",
+    "resolution": "1080P",
+    "aspect_ratio": "9:16",
+    "model": "minimax-h3-max-text-to-video"
+  },
+  "quote_usd": 0.75,
+  "queue_id": "01a24c20-47f2-7625-a7ae-d121a8a6c5ed",
+  "seconds": 13
+}
