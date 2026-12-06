@@ -1,0 +1,23 @@
+{
+  "model": "minimax/h3-max/text-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video, amateur home footage, slightly shaky. Overcast daytime backyard. A man's hand grabs the edge of a hot tub cover and flips it open, revealing disgusting neglected water: cloudy murky greenish gray water with a thick layer of dirty brown foam and scum along the edges, a few floating dead leaves. The camera tilts down closer to the gross water. Natural phone camera look, real daylight, no cinematic color grading, no slow motion. No text, no logos.",
+    "prompt_expansion_mode": "disabled",
+    "aspect_ratio": "9:16",
+    "resolution": "768P",
+    "duration": 6
+  },
+  "seconds": 10,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab54640/H1emt-FrgqhLn9CIys8oH_minimax-h3.mp4",
+      "content_type": "video/mp4",
+      "file_name": "H1emt-FrgqhLn9CIys8oH_minimax-h3.mp4",
+      "file_size": 12198592
+    },
+    "expanded_prompt": null,
+    "timings": {
+      "inference": 3.82210814600694
+    }
+  }
+}
