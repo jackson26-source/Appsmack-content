@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video, amateur home footage, steady framing on both men the whole time. Sunny late afternoon, suburban backyard. A man in his thirties in a t-shirt and shorts stands next to his hot tub, which has crystal clear sparkling blue water with the jets gently bubbling. Over the low wooden fence, his neighbor, a man in his forties in a polo shirt, leans on the fence, looks at the clear water in disbelief and asks: \"How is your hot tub always so clear? Mine looks like soup.\" The first man grins, pulls his phone out of his pocket, holds it up toward the neighbor and says: \"TubWise.\" The neighbor squints at the phone. Natural phone camera look, real daylight, natural speech audio, no music, no subtitles, no text, no logos, no readable phone screen.",
+    "aspect_ratio": "9:16",
+    "duration": "8s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music, floating objects, cloudy water"
+  },
+  "seconds": 120,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab56308/hi9OkBHKnaPXiEyY6yJmk_a2433284f0c84036b4c25e3672eb2866.mp4",
+      "content_type": "video/mp4",
+      "file_name": "a2433284f0c84036b4c25e3672eb2866.mp4",
+      "file_size": 17484324
+    }
+  }
+}
