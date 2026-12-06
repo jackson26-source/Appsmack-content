@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video, amateur home footage at night, slightly shaky, filmed by her boyfriend. Backyard pool and hot tub with glowing blue underwater lights. A confident, very curvy, full-figured adult woman in her late twenties with a large bust and wide hips, wearing a black bikini that stays on the whole time, sits on the edge of the hot tub with wet hair pushed back. She looks straight into the camera, bites her lower lip playfully, then raises an eyebrow and asks in a teasing voice: \"Do you even clean the hot tub?\" Then she smirks. Tasteful, no nudity. Natural phone camera look, real lighting, natural speech audio, no music, no subtitles, no text, no logos.",
+    "aspect_ratio": "9:16",
+    "duration": "6s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music, nudity"
+  },
+  "seconds": 75,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab55ac0/-ZHu2zGusbFn5R-G0sPMk_4f7e6dd4de154b3b933b2cc58f7e0487.mp4",
+      "content_type": "video/mp4",
+      "file_name": "4f7e6dd4de154b3b933b2cc58f7e0487.mp4",
+      "file_size": 4692807
+    }
+  }
+}
