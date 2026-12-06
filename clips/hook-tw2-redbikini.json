@@ -1,0 +1,23 @@
+{
+  "model": "minimax/h3-max/text-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video at night, amateur home footage, filmed by her boyfriend standing beside a backyard hot tub. Steam rising off crystal clear water, glowing blue underwater lights, warm string lights overhead. A confident adult woman in her late twenties wearing a red bikini relaxes in the hot tub with her arms resting on the edge. She glances up at the camera, laughs, gives a playful smile and a little wave for him to join her. Natural phone-camera look, real-life lighting, slight handheld shake, no cinematic grading, no slow motion. Natural sound of bubbling jets. No text, no logos.",
+    "prompt_expansion_mode": "disabled",
+    "aspect_ratio": "9:16",
+    "resolution": "1080P",
+    "duration": 6
+  },
+  "seconds": 13,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab5442e/TcvRu6eAh3vjZK6jul4wh_minimax-h3.mp4",
+      "content_type": "video/mp4",
+      "file_name": "TcvRu6eAh3vjZK6jul4wh_minimax-h3.mp4",
+      "file_size": 13157117
+    },
+    "expanded_prompt": null,
+    "timings": {
+      "inference": 4.327929685998242
+    }
+  }
+}
