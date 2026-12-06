@@ -1,0 +1,41 @@
+name: Venice clip
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "Venice video model id (or 'list' to save the model list)"
+        required: true
+        default: "wan-2-7-enhanced-text-to-video"
+      input_json:
+        description: "Queue body without model, e.g. {\"prompt\": \"...\", \"duration\": \"5s\", \"aspect_ratio\": \"9:16\"}"
+        required: true
+        default: "{}"
+      name:
+        description: "Output file name (no extension)"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: generate
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate on Venice
+        env:
+          VENICE_API_KEY: ${{ secrets.VENICE_API_KEY }}
+          MODEL: ${{ inputs.model }}
+          INPUT_JSON: ${{ inputs.input_json }}
+          NAME: ${{ inputs.name }}
+        run: python3 scripts/venice_generate.py
+      - name: Commit result
+        run: |
+          git config user.name "appsmack-bot"
+          git config user.email "bot@appsmack.com"
+          git add clips/
+          git commit -m "clip: ${{ inputs.name }}" || echo "nothing to commit"
+          git pull --rebase
+          git push
