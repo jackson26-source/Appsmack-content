@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video, amateur home footage, filmed by a friend. Daytime suburban backyard. An open hot tub with gross, neglected water: cloudy, murky greenish gray water with dirty foam and a few dead leaves floating. A woman in her early twenties wearing a gray hoodie and jeans stands next to her dad, a man in his fifties in a faded blue t-shirt and baseball cap who is holding up the edge of the hot tub cover. Both stay standing outside the hot tub the whole time. She looks at him, half annoyed and half laughing, and says clearly: \"Dad, my friends said they don't want to get in our hot tub anymore because it's too dirty.\" The dad slowly looks down at the dirty water, then back at her with an embarrassed face and scratches his head. Natural phone camera look, real daylight, natural speech audio, no music, no subtitles, no text, no logos.",
+    "aspect_ratio": "9:16",
+    "duration": "8s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music, getting into the hot tub, clear water"
+  },
+  "seconds": 117,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab55a45/6UGnc7EAixcopaJeghShV_792e22891566460d89865380518c7bdd.mp4",
+      "content_type": "video/mp4",
+      "file_name": "792e22891566460d89865380518c7bdd.mp4",
+      "file_size": 32043046
+    }
+  }
+}
