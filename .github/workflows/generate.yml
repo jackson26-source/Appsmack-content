@@ -15,7 +15,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: generate
+  group: clip-${{ inputs.name }}
   cancel-in-progress: false
 jobs:
   generate:
@@ -36,5 +36,4 @@ jobs:
           git config user.email "bot@appsmack.com"
           git add clips/
           git commit -m "clip: ${{ inputs.name }}" || echo "nothing to commit"
-          git pull --rebase
-          git push
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep $((i*5)); done
