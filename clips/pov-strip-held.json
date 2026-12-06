@@ -1,0 +1,23 @@
+{
+  "model": "minimax/h3-max/image-to-video",
+  "input": {
+    "image_url": "https://raw.githubusercontent.com/jackson26-source/Appsmack-content/main/clips/strip-start.png",
+    "prompt": "Handheld iPhone footage. The man's hand holds the hot tub test strip steady in front of the camera with only a slight natural handheld sway, then tilts it a little toward the camera. The strip and its five square colored pads stay exactly as they are, nothing changes on the strip. The hot tub water bubbles gently in the background. Natural phone camera look, no slow motion, no text.",
+    "prompt_expansion_mode": "disabled",
+    "resolution": "1080P",
+    "duration": 6
+  },
+  "seconds": 14,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab5580a/-gLa05Fmsw0PEU8o6tVM6_minimax-h3.mp4",
+      "content_type": "video/mp4",
+      "file_name": "-gLa05Fmsw0PEU8o6tVM6_minimax-h3.mp4",
+      "file_size": 7182780
+    },
+    "expanded_prompt": null,
+    "timings": {
+      "inference": 4.678290349998861
+    }
+  }
+}
