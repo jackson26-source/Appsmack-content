@@ -1,0 +1,14 @@
+{
+  "provider": "venice",
+  "model": "minimax-h3-max-text-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video at dusk, amateur home footage. A group of three friends in their early twenties, wearing regular swimsuits and t-shirts, sit in a crystal clear sparkling blue backyard hot tub with the jets bubbling and string lights above, laughing and talking, one of them raises a drink and cheers toward the camera. Friendly, wholesome, casual. Natural phone camera look, real lighting, no cinematic color grading, no slow motion. No text, no logos.",
+    "duration": "6s",
+    "resolution": "1080P",
+    "aspect_ratio": "9:16",
+    "model": "minimax-h3-max-text-to-video"
+  },
+  "quote_usd": 0.75,
+  "queue_id": "01a24bfe-0ebc-7599-a32f-97f9f2c42a2d",
+  "seconds": 14
+}
