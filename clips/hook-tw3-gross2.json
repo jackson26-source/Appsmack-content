@@ -1,0 +1,23 @@
+{
+  "model": "minimax/h3-max/text-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video, amateur home footage, slightly shaky. Overcast daytime backyard. A man's hand grabs the edge of a hot tub cover and flips it open, revealing a disgusting, long neglected hot tub: swampy opaque dark green and brown water like a pond, thick slimy green algae coating the walls and seats, clumps of yellowish gray foam and floating scum mats, soggy dead leaves, twigs and a few dead bugs floating on top, a black slimy ring of grime along the waterline, the jets crusted with brown gunk. The camera tilts down closer to the nasty water and a bit of slimy foam drips off the underside of the cover. Natural phone camera look, real daylight, no cinematic color grading, no slow motion. No text, no logos.",
+    "prompt_expansion_mode": "disabled",
+    "aspect_ratio": "9:16",
+    "resolution": "768P",
+    "duration": 6
+  },
+  "seconds": 13,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab54752/AO9eCja76N7IcpXUG9tt7_minimax-h3.mp4",
+      "content_type": "video/mp4",
+      "file_name": "AO9eCja76N7IcpXUG9tt7_minimax-h3.mp4",
+      "file_size": 13109237
+    },
+    "expanded_prompt": null,
+    "timings": {
+      "inference": 3.835697090999929
+    }
+  }
+}
