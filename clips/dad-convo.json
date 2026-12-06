@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video, amateur home footage, filmed by a friend, steady framing on both people the whole time. Daytime suburban backyard. An open hot tub in the foreground with gross, neglected water: cloudy, murky greenish gray water with dirty foam and a few dead leaves floating. The hot tub cover is already off and lies folded flat on the ground behind the tub. A woman in her early twenties in a bikini stands next to her dad, a man in his fifties in a faded blue t-shirt and tan baseball cap. Both stay standing outside the hot tub the whole time. First she points at the water, looks at him, half annoyed and half laughing, and says quickly: \"Dad, my friends said they don't want to get in our hot tub anymore because it's too dirty.\" The dad glances at the dirty water, then turns to her with a sly confident smile and answers: \"Well... I heard about this app. TubWise.\" Natural phone camera look, real daylight, natural speech audio, no music, no subtitles, no text, no logos.",
+    "aspect_ratio": "9:16",
+    "duration": "8s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music, getting into the hot tub, clear water, floating objects, objects in the sky"
+  },
+  "seconds": 143,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab55a92/V8Rr7SDVZTXZ34PY06DV-_5477f13830a148f4889c2f82e0e46c3c.mp4",
+      "content_type": "video/mp4",
+      "file_name": "5477f13830a148f4889c2f82e0e46c3c.mp4",
+      "file_size": 28346104
+    }
+  }
+}
