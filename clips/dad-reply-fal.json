@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video, amateur home footage. Daytime suburban backyard next to a hot tub. A man in his fifties in a faded blue t-shirt and baseball cap looks at the camera with a determined face, pulls his phone out of his pocket and says: \"Alright. I'm fixing it tonight.\" Then he starts tapping on his phone. He stays standing outside the hot tub. Natural phone camera look, real daylight, natural speech audio, no music, no subtitles, no text, no logos.",
+    "aspect_ratio": "9:16",
+    "duration": "4s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music"
+  },
+  "seconds": 88,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab55a44/z3w5TWM54LuZVyGZf-tSU_1522cd3275a242008cb38386bf30eb89.mp4",
+      "content_type": "video/mp4",
+      "file_name": "1522cd3275a242008cb38386bf30eb89.mp4",
+      "file_size": 11041717
+    }
+  }
+}
