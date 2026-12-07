@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast/image-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video at night, slightly shaky. The couple sits in the crystal clear glowing blue hot tub, laughing together, they clink their glasses and take a sip, the jets gently bubble and light steam rises. Natural phone camera look, real night lighting, ambient bubbling water audio and soft laughter, no music, no subtitles, no text, no logos.",
+    "image_url": "https://raw.githubusercontent.com/jackson26-source/Appsmack-content/main/clips/date-clear-still.png",
+    "aspect_ratio": "9:16",
+    "duration": "6s",
+    "resolution": "1080p",
+    "generate_audio": true
+  },
+  "seconds": 99,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab57ce4/OqwVahC01CmlcdVCI8pHe_4d16956e0a0e4bb38d96e502db7e622e.mp4",
+      "content_type": "video/mp4",
+      "file_name": "4d16956e0a0e4bb38d96e502db7e622e.mp4",
+      "file_size": 12110243
+    }
+  }
+}
