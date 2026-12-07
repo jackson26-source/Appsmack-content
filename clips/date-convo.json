@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video, amateur home footage at night, filmed by a friend, steady framing on both people the whole time. Backyard with warm string lights. A man in his late twenties in swim trunks proudly lifts the cover off his hot tub for his date and the camera sees the water: cloudy, murky greenish gray water with dirty foam and a few dead leaves floating, lit by a dim underwater light. His date, an attractive woman in her mid twenties in a black bikini holding a towel, stands next to him outside the hot tub. She leans in, recoils, wrinkles her nose and says: \"Ew. When's the last time you changed this water?\" He freezes, looks at the water, then back at her with an awkward guilty smile and says: \"Define changed.\" Both stay standing outside the hot tub. Natural phone camera look, real night lighting, natural speech audio, no music, no subtitles, no text, no logos.",
+    "aspect_ratio": "9:16",
+    "duration": "8s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music, getting into the hot tub, clear water, floating objects, nudity"
+  },
+  "seconds": 142,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab57c42/64xUjKn3-vIvb3_h4T17V_ed237aaa67af49b48e59178fdebaa321.mp4",
+      "content_type": "video/mp4",
+      "file_name": "ed237aaa67af49b48e59178fdebaa321.mp4",
+      "file_size": 16823367
+    }
+  }
+}
