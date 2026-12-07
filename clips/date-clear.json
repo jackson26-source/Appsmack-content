@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video at night. Backyard hot tub with crystal clear sparkling blue water glowing from the underwater lights, jets gently bubbling, light steam rising, warm string lights overhead. A man in his late twenties and an attractive woman in her mid twenties in a black bikini sit relaxed in the clear water, laughing together and clinking two glasses. Natural phone camera look, real night lighting, ambient bubbling audio, no music, no subtitles, no text, no logos.",
+    "aspect_ratio": "9:16",
+    "duration": "6s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music, murky water, nudity"
+  },
+  "seconds": 86,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab57c3e/2tDyqd-wjtf33xOYqxcHm_14ac4545ac244e18a66ebd16d06d0575.mp4",
+      "content_type": "video/mp4",
+      "file_name": "14ac4545ac244e18a66ebd16d06d0575.mp4",
+      "file_size": 13545342
+    }
+  }
+}
