@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video at dusk, amateur footage filmed by a friend, steady framing on both women the whole time. Backyard party with string lights. Two attractive women in their mid twenties in bikinis stand at the edge of an open hot tub with gross neglected water: cloudy, murky greenish gray water with dirty foam on top. The first woman, a brunette, dips her toe in, pulls it back fast, scrunches her face and says: \"Wait, is it supposed to smell like this?\" Her friend, a blonde, grabs her arm, laughing, and says: \"Don't get in. He never tests it.\" Both stay standing outside the hot tub. Natural phone camera look, real lighting, natural speech audio, party chatter in the background, no music, no subtitles, no text, no logos.",
+    "aspect_ratio": "9:16",
+    "duration": "8s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music, getting into the hot tub, clear water, nudity"
+  },
+  "seconds": 105,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab58991/Cy6sWuevxHsm65owyJzh6_04891e3d1c0a4a24b7701f2995da4bfe.mp4",
+      "content_type": "video/mp4",
+      "file_name": "04891e3d1c0a4a24b7701f2995da4bfe.mp4",
+      "file_size": 24858454
+    }
+  }
+}
