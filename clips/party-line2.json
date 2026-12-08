@@ -1,0 +1,21 @@
+{
+  "model": "fal-ai/veo3.1/fast/image-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video at dusk, steady framing on both women. Both stand upright on the deck behind the hot tub. Only the woman on the RIGHT, the blonde in the BLUE bikini, speaks: she laughs, puts a hand on her friend's arm, shakes her head and says: \"Don't get in. He never tests it.\" The woman on the LEFT, the brunette in the RED bikini, does not speak at all: her mouth stays closed, she just listens and grimaces. Neither of them bends down or touches the water. Natural phone camera look, real lighting, natural speech audio, quiet party chatter in the background, no music, no subtitles, no text, no logos.",
+    "image_url": "https://raw.githubusercontent.com/jackson26-source/Appsmack-content/main/clips/party-line1-end.png",
+    "aspect_ratio": "9:16",
+    "duration": "4s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music, the brunette talking, brunette speaking, bending over, reaching into the water, touching the water, stepping into the hot tub, clear water, nudity"
+  },
+  "seconds": 111,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab5a4ab/FV2jZQcyPOPG5v6L_Xbsh_ee0dd47e7e2245fbbaa7dd2835920944.mp4",
+      "content_type": "video/mp4",
+      "file_name": "ee0dd47e7e2245fbbaa7dd2835920944.mp4",
+      "file_size": 9718476
+    }
+  }
+}
