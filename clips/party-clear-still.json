@@ -1,0 +1,26 @@
+{
+  "model": "fal-ai/nano-banana/edit",
+  "input": {
+    "prompt": "Same two women, same faces, same hair, same red and blue bikinis, same backyard at dusk with the same string lights and house. Now both are sitting inside the hot tub, submerged to the chest, smiling and laughing, and the water is crystal clear sparkling blue, gently bubbling, with a little steam. No foam, no leaves. Candid vertical iPhone photo, natural lighting. No text.",
+    "image_urls": [
+      "https://raw.githubusercontent.com/jackson26-source/Appsmack-content/main/clips/party-hand.png"
+    ],
+    "num_images": 1,
+    "output_format": "png",
+    "aspect_ratio": "9:16"
+  },
+  "seconds": 13,
+  "result": {
+    "images": [
+      {
+        "url": "https://v3b.fal.media/files/b/0ab589b9/3rgQJ2vCkycXIiekLmwsF_JAyVdH4s.png",
+        "content_type": "image/png",
+        "file_name": "3rgQJ2vCkycXIiekLmwsF_JAyVdH4s.png",
+        "file_size": null,
+        "width": 768,
+        "height": 1344
+      }
+    ],
+    "description": ""
+  }
+}
