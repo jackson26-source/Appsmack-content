@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video at dusk, filmed by a friend from a few steps away, full-frame, steady framing on both women the whole time. Backyard with string lights. In the foreground an open hot tub, jets off, with disgusting neglected water: murky greenish brown, cloudy, with a gray film of scummy foam and a few dead leaves floating. Two attractive women in their mid twenties in bikinis stand on the wooden deck beside the hot tub, completely dry, and never step into it. The brunette in a red bikini crouches, touches the murky water with one finger, pulls her hand back, scrunches her nose and says: \"Wait, is it supposed to smell like this?\" Then the blonde in a blue bikini pulls her back by the arm, laughing, and says: \"Don't get in. He never tests it.\" Each line is said once. Natural phone camera look, real lighting, natural speech audio, quiet party chatter in the background, no music, no subtitles, no text, no logos.",
+    "aspect_ratio": "9:16",
+    "duration": "8s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music, people in the hot tub, standing in the water, wading, clear water, white bubbly water, jets running, nudity, repeated lines"
+  },
+  "seconds": 106,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab589a6/KO18u6y4pqeKgaL0B4gME_1fa7557496034c5c82ef5e2c0b8342c4.mp4",
+      "content_type": "video/mp4",
+      "file_name": "1fa7557496034c5c82ef5e2c0b8342c4.mp4",
+      "file_size": 16649470
+    }
+  }
+}
