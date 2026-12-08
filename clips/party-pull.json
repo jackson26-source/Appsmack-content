@@ -1,0 +1,21 @@
+{
+  "model": "fal-ai/veo3.1/fast/image-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video at dusk, steady framing on both women. The brunette in the red bikini starts to lean toward the murky foamy hot tub water. The blonde in the blue bikini grabs her arm and pulls her back up onto the deck, laughing, and says: \"Don't get in. He never tests it.\" The brunette stands up next to her, grimacing and laughing, and both stay standing on the deck beside the hot tub, completely dry. The line is said once. Natural phone camera look, real lighting, natural speech audio, quiet party chatter in the background, no music, no subtitles, no text, no logos.",
+    "image_url": "https://raw.githubusercontent.com/jackson26-source/Appsmack-content/main/clips/party-hand.png",
+    "aspect_ratio": "9:16",
+    "duration": "4s",
+    "resolution": "1080p",
+    "generate_audio": true,
+    "negative_prompt": "subtitles, captions, text, music, stepping into the hot tub, standing in the water, wading, clear water, nudity, repeated lines"
+  },
+  "seconds": 94,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab589bf/noyA9hrAA4q6XWXhHZpkd_608993c525d14e0b9f29d115ef913d1d.mp4",
+      "content_type": "video/mp4",
+      "file_name": "608993c525d14e0b9f29d115ef913d1d.mp4",
+      "file_size": 9398144
+    }
+  }
+}
