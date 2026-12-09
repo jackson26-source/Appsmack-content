@@ -1,0 +1,23 @@
+{
+  "model": "fal-ai/nano-banana",
+  "input": {
+    "prompt": "Candid vertical iPhone photo, 9:16, filmed by a friend, daytime suburban backyard. A frustrated man in his mid thirties in a t-shirt and shorts stands next to an open hot tub with cloudy, milky, hazy water. He holds up a very long paper store receipt that hangs down past his waist toward the camera, and next to his feet on the hot tub step sit a pile of pool and spa chemical bottles and tubs with plain unbranded labels. He looks into the camera with an exasperated expression. Waist-up framing with the receipt and the cloudy water clearly visible. Natural phone camera look, real daylight, no readable text, no logos.",
+    "num_images": 1,
+    "output_format": "png",
+    "aspect_ratio": "9:16"
+  },
+  "seconds": 13,
+  "result": {
+    "images": [
+      {
+        "url": "https://v3b.fal.media/files/b/0ab5af8b/c1NRtycj7KMBQxTWWSEMF_AC3az1yS.png",
+        "content_type": "image/png",
+        "file_name": "c1NRtycj7KMBQxTWWSEMF_AC3az1yS.png",
+        "file_size": null,
+        "width": 768,
+        "height": 1344
+      }
+    ],
+    "description": ""
+  }
+}
