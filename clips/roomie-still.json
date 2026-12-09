@@ -1,0 +1,23 @@
+{
+  "model": "fal-ai/nano-banana",
+  "input": {
+    "prompt": "Candid vertical iPhone photo, 9:16, late afternoon golden light in a small backyard of a rental house. An attractive woman in her mid twenties in a white bikini, with a beach towel over one shoulder, stands next to a hot tub and holds the edge of its gray vinyl cover folded halfway back. The open half shows disgusting neglected water: murky green, cloudy, with a scummy film and a few dead leaves. She looks straight into the camera with a horrified, disgusted face. Full body to the knees visible, hot tub water clearly visible in the lower part of the frame. Natural phone camera look, real daylight, no text, no logos.",
+    "num_images": 1,
+    "output_format": "png",
+    "aspect_ratio": "9:16"
+  },
+  "seconds": 13,
+  "result": {
+    "images": [
+      {
+        "url": "https://v3b.fal.media/files/b/0ab5af7c/BTiB2VWWlErATP3i32imJ_w31uniXz.png",
+        "content_type": "image/png",
+        "file_name": "BTiB2VWWlErATP3i32imJ_w31uniXz.png",
+        "file_size": null,
+        "width": 768,
+        "height": 1344
+      }
+    ],
+    "description": ""
+  }
+}
