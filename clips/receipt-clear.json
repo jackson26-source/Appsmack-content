@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast/image-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video in daylight, slightly shaky. The man relaxes in the crystal clear sparkling blue hot tub, leans back with a big satisfied smile, glances at his phone, then gives the camera a thumbs up. Gentle bubbles. Natural phone camera look, real daylight, no text, no logos.",
+    "image_url": "https://raw.githubusercontent.com/jackson26-source/Appsmack-content/main/clips/receipt-clear-still.png",
+    "aspect_ratio": "9:16",
+    "duration": "4s",
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "seconds": 92,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab5afd7/1pKNMt5PtKjlxFaBGaUfh_483577a22acb467c9802681388fc1a9e.mp4",
+      "content_type": "video/mp4",
+      "file_name": "483577a22acb467c9802681388fc1a9e.mp4",
+      "file_size": 13017113
+    }
+  }
+}
