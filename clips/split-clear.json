@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast/image-to-video",
+  "input": {
+    "prompt": "Static handheld vertical iPhone shot looking down at the same open hot tub, almost no camera movement. The crystal clear sparkling blue water gently ripples with soft bubbles from the jets and sunlight sparkles on the surface, the seats and floor clearly visible. Natural daylight. No people, no text, no logos.",
+    "image_url": "https://raw.githubusercontent.com/jackson26-source/Appsmack-content/main/clips/split-clear-still.png",
+    "aspect_ratio": "9:16",
+    "duration": "4s",
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "seconds": 106,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab5afbd/cLX8I6daGrDORCzMpk9UN_75b0e80fc6b74c3f9f695cd8747c7702.mp4",
+      "content_type": "video/mp4",
+      "file_name": "75b0e80fc6b74c3f9f695cd8747c7702.mp4",
+      "file_size": 8006831
+    }
+  }
+}
