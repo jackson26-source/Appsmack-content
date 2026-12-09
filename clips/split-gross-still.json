@@ -1,0 +1,23 @@
+{
+  "model": "fal-ai/nano-banana",
+  "input": {
+    "prompt": "Candid vertical iPhone photo, 9:16, looking down at an open backyard hot tub on a wooden deck in daylight, the gray cover folded back. The water is disgusting and neglected: murky green, cloudy, with a scummy foamy film on top and a few dead leaves floating. The whole hot tub and its seats are visible in the frame. Natural phone camera look, real daylight, no people, no text, no logos.",
+    "num_images": 1,
+    "output_format": "png",
+    "aspect_ratio": "9:16"
+  },
+  "seconds": 13,
+  "result": {
+    "images": [
+      {
+        "url": "https://v3b.fal.media/files/b/0ab5af8e/-WfmXR--ivsuTuRYiL41u_dRgo6l8c.png",
+        "content_type": "image/png",
+        "file_name": "-WfmXR--ivsuTuRYiL41u_dRgo6l8c.png",
+        "file_size": null,
+        "width": 768,
+        "height": 1344
+      }
+    ],
+    "description": ""
+  }
+}
