@@ -1,0 +1,26 @@
+{
+  "model": "fal-ai/nano-banana/edit",
+  "input": {
+    "prompt": "Same woman, same face, same long dark hair, same black bikini. New place: an ordinary small suburban backyard at dusk with a wooden fence and a plain patio. She stands next to a small, worn backyard hot tub, holding its gray vinyl cover folded halfway back. The open half shows disgusting neglected water: murky green, cloudy, with a scummy foam film and a few dead leaves floating. She looks into the camera with a flat, unimpressed, disgusted face. Waist-up framing with the murky water clearly visible in the lower part of the frame. Candid vertical iPhone photo, natural lighting. No text.",
+    "image_urls": [
+      "https://raw.githubusercontent.com/jackson26-source/Appsmack-content/main/clips/hotel-still.png"
+    ],
+    "num_images": 1,
+    "output_format": "png",
+    "aspect_ratio": "9:16"
+  },
+  "seconds": 20,
+  "result": {
+    "images": [
+      {
+        "url": "https://v3b.fal.media/files/b/0ab604bd/IfqbxpHA8vSbONvxzATbP_ShbRrr4d.png",
+        "content_type": "image/png",
+        "file_name": "IfqbxpHA8vSbONvxzATbP_ShbRrr4d.png",
+        "file_size": null,
+        "width": 768,
+        "height": 1344
+      }
+    ],
+    "description": ""
+  }
+}
