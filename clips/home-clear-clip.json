@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast/image-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video at dusk, slightly shaky. The woman relaxes in her crystal clear sparkling blue backyard hot tub, leans back, smiles and gives the camera a satisfied nod, gentle bubbles. She does not speak. Natural phone camera look, no text, no logos.",
+    "image_url": "https://raw.githubusercontent.com/jackson26-source/Appsmack-content/main/clips/home-clear-still.png",
+    "aspect_ratio": "9:16",
+    "duration": "4s",
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "seconds": 99,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab604e3/Mc0UbCkLFc3aSeYf7OMMb_934f712476ed498c959c1d9d15aa5a8d.mp4",
+      "content_type": "video/mp4",
+      "file_name": "934f712476ed498c959c1d9d15aa5a8d.mp4",
+      "file_size": 8215485
+    }
+  }
+}
