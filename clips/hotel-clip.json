@@ -1,0 +1,20 @@
+{
+  "model": "fal-ai/veo3.1/fast/image-to-video",
+  "input": {
+    "prompt": "Candid handheld vertical iPhone video at night, slightly shaky. The woman relaxes in the glowing crystal clear turquoise hot tub, tilts her head back and smiles blissfully, runs a hand through the sparkling water, gentle bubbles and light steam, palm trees swaying behind her. She does not speak. Natural phone camera look, no text, no logos.",
+    "image_url": "https://raw.githubusercontent.com/jackson26-source/Appsmack-content/main/clips/hotel-still.png",
+    "aspect_ratio": "9:16",
+    "duration": "4s",
+    "resolution": "1080p",
+    "generate_audio": false
+  },
+  "seconds": 96,
+  "result": {
+    "video": {
+      "url": "https://v3b.fal.media/files/b/0ab604d2/yibqLpq1yQcKXKsbA6Rk0_948d99cbf1744f249ef3d2cb061e8d75.mp4",
+      "content_type": "video/mp4",
+      "file_name": "948d99cbf1744f249ef3d2cb061e8d75.mp4",
+      "file_size": 9077146
+    }
+  }
+}
