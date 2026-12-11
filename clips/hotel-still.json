@@ -1,0 +1,23 @@
+{
+  "model": "fal-ai/nano-banana",
+  "input": {
+    "prompt": "Candid vertical iPhone photo, 9:16, at night at a luxury resort. An attractive woman in her mid twenties with long dark hair, wearing a black bikini, sits relaxed in a gorgeous infinity-edge hot tub on a rooftop terrace with crystal clear glowing turquoise water lit from below, gentle bubbles and light steam, palm trees and warm string lights and a city skyline behind her. She smiles blissfully at the camera with her arms resting on the edge. Waist-up framing, the clear water clearly visible. Natural phone camera look, no text, no logos.",
+    "num_images": 1,
+    "output_format": "png",
+    "aspect_ratio": "9:16"
+  },
+  "seconds": 13,
+  "result": {
+    "images": [
+      {
+        "url": "https://v3b.fal.media/files/b/0ab604b3/K0VGUcQJvUXhKVmUK_44N_vsbP1ui0.png",
+        "content_type": "image/png",
+        "file_name": "K0VGUcQJvUXhKVmUK_44N_vsbP1ui0.png",
+        "file_size": null,
+        "width": 768,
+        "height": 1344
+      }
+    ],
+    "description": ""
+  }
+}
